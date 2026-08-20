@@ -188,7 +188,7 @@ for VR & AR Web Apps
 - [Three Quarks](https://quarks.art/) ![][threejs-badge] - The Fastest Real-Time Particle VFX Engine for Web Experiences For Games, VR, AR, and UX
 - [Three Nebula](https://three-nebula.org/) ![][threejs-badge] - A WebGL based 3D particle system engine for Three.js
 - [r3f-effekseer](https://github.com/Ctrlmonster/r3f-effekseer) ![][r3f-badge] - Provide React bindings for the WebGL + WASM runtime of Effekseer. Effekseer is a mature Particle Effect Creation Tool, which supports major game engines, is used in many commercial games, and includes its own free to use editor
-
+* [NixieFX](https://nixiefx.com/) - A full-featured Three.js particle editor with its own runtime, built for HTML5 web games and AI-first workflows.
 ## Physics Engine
 
 - [@react-three/rapier](https://github.com/pmndrs/react-three-rapier) ![][r3f-badge] ([Rapier](https://rapier.rs/) ![][rust-badge]  ![][wasm-badge]) - A wrapper library around the Rapier (Fast 2D and 3D physics engine for the Rust) WASM-based physics engine, designed to slot seamlessly into a @react-three/fiber pipeline
